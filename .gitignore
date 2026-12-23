@@ -1,0 +1,7 @@
+/dist/
+/data/
+/.build-tools/
+/.verify/
+__pycache__/
+*.pyc
+startup.log
